@@ -1,6 +1,8 @@
-# 🎓 Syllabus & Labor Market Alignment System
+# 🎓 Curriculum Market Alignment AI
+**Syllabus & Labor Market Alignment System**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-curriculum--market--alignment--ai-181717?logo=github)](https://github.com/sathishr-ai/curriculum-market-alignment-ai)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
@@ -79,6 +81,12 @@ An AI-powered **Curriculum Intelligence & Career Readiness Platform** that bridg
 ---
 
 ## 🚀 Quick Start (Local Development)
+
+### 0. Clone the Repository
+```bash
+git clone https://github.com/sathishr-ai/curriculum-market-alignment-ai.git
+cd curriculum-market-alignment-ai
+```
 
 ### 1. Backend Setup
 ```bash

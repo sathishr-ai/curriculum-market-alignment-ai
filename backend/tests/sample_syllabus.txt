@@ -1,0 +1,22 @@
+Course Objectives
+Introduce cloud computing architectures, virtualization, and distributed systems.
+
+Module 1: Cloud Principles and Virtualization
+Foundations of cloud computing; IaaS, PaaS, SaaS models.
+Virtual machines, hypervisors, and containerization with Docker.
+
+Module 2: Cloud Infrastructure & Services
+Amazon Web Services (AWS): EC2 compute instances, S3 object storage, and VPC networking.
+Relational databases with PostgreSQL and NoSQL with DynamoDB.
+
+Module 3: Continuous Integration & Deployment
+CI/CD pipelines with GitHub Actions; Infrastructure as Code using Terraform.
+Linux shell scripting and server configuration.
+
+Practicals
+1. Containerize a multi-tier web application using Docker.
+2. Provision cloud infrastructure on AWS using Terraform.
+3. Deploy an automated CI/CD pipeline for integration testing.
+
+Learning Outcomes
+Students will architect, test, and deploy production cloud applications with Git version control and team collaboration.

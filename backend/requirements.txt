@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic[email]
+PyJWT
+bcrypt
+python-multipart
+pdfplumber
+python-docx
+scikit-learn
+numpy
+reportlab
+openpyxl
+sentence-transformers
